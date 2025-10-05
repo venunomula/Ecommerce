@@ -16,7 +16,7 @@ function App() {
       <BrowserRouter>
       <Navbar/>
       <Routes>
-        <Route path='/' element={<Shop/>}/>
+        <Route path='/Ecommerce' element={<Shop/>}/>
         <Route path='/mens' element={<ShopCatogery banner={mens_banner} category="men"/>}/>
         <Route path='/womens' element={<ShopCatogery banner={womens_banner} category="women"/>}/>
         <Route path='/kids' element={<ShopCatogery banner={kids_banner} category="kid"/>}/>
